@@ -5,5 +5,5 @@
 
 * [Сведения о предлагаемом алгоритме](https://github.com/EvgeniyBurdin/django_treensl/wiki/Алгоритм)
 * [Установка приложения](https://github.com/EvgeniyBurdin/django_treensl/wiki/Установка-приложения) 
-* Создание моделей и их подключение
+* Создание своих моделей
 * Краткое описание текущей реализация
