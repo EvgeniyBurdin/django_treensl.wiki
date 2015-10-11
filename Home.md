@@ -1,5 +1,5 @@
 # django-treensl
 Приложение для реализации структуры дерева в модели
-* [Алгоритм](https://github.com/EvgeniyBurdin/django_treensl/wiki/Алгоритм)
-* Реализация
-* Установка
+* [Сведения о предлагаемом алгоритме](https://github.com/EvgeniyBurdin/django_treensl/wiki/Алгоритм)
+* Установка и подключение таблиц
+* Краткое описание текущей реализация
