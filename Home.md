@@ -7,3 +7,5 @@
 * [Установка приложения](https://github.com/EvgeniyBurdin/django_treensl/wiki/Установка-приложения) 
 * [Использование приложения](https://github.com/EvgeniyBurdin/django_treensl/wiki/Использование-приложения)
 * Краткое описание текущей реализация
+
+Поддерживаемые БД: PostgreSQL 9.1 и выше
